@@ -1,3 +1,3 @@
 Welcome to the GeoMop wiki!
 
-[NetGen Compile Instruction](NetGen_Compile)
+[NetGen Compile Instruction](NetGen-Compile-Instruction)
