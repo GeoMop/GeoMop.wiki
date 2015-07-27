@@ -1,4 +1,8 @@
-Welcome to the GeoMop wiki!
+GeoMop
+======
 
-[NetGen Compile Instruction](NetGen-Compile-Instruction)
-[Python OCC Compile Instruction](Python-OCC-Compile-Instruction)
+Instructions for Developers
+---------------------------
+
+* [NetGen Compile Instruction](NetGen-Compile-Instruction)
+* [Python OCC Compile Instruction](Python-OCC-Compile-Instruction)
