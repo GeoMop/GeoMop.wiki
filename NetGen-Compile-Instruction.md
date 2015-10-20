@@ -1,7 +1,7 @@
 NetGen Compile Instruction
 --------------------------
 
-[NetGen](http://sourceforge.net/projects/netgen-mesher/) is horrible software and it is not easy to compile it. :-1: 
+[NetGen](http://sourceforge.net/projects/netgen-mesher/) is Ad-hoc software and it is not easy to compile it. :-1: 
 
 You will need to compile it with support of [OpenCascade](http://www.opencascade.org/), because you will need to read some CAD formats.
 
