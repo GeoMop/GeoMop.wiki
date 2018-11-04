@@ -47,6 +47,11 @@ Qt Designer provides four editing modes that can be selected in the toolbar.
 - **Edit Buddies** to relate labels to their input items. More generally if you click one object the focus will be transferred to the target object.
 - **Edit Tab Order** in which order the Tab will switch between input elements of a dialog.
 
+### Other useful videos
+[Layouts, Signals, Buddies, Tab order](https://www.youtube.com/watch?v=2edb0VOkx-k) - this is tutorial for QCreator and C++ but useful to understand concept anyway.
+[Series of tutorials](https://www.youtube.com/playlist?list=PLYf4Vz9V1ESrVD_NMDlwRjgo8jn2UNEND) - not so good but at least someone who already did something serious.
+
+
 ## Integration into an App
 The `pyuic5` compiler produce a file like:
 ```
