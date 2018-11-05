@@ -53,7 +53,11 @@ Qt Designer provides four editing modes that can be selected in the toolbar.
 
 
 ## Integration into an App
-The `pyuic5` compiler produce a file like:
+Call of `pyuic5` compiler 
+```
+pyuic5 example_dialog.ui -x -o example_dialog_ui.py
+
+produces a file like:
 ```
 ...
 # Created by: PyQt5 UI code generator 5.11.2
@@ -85,3 +89,6 @@ class ExampleDialog():
 ```
 Note that names of individual widget objects can be specified in the Property Editor, this helps to keep the code readable.
 
+## Resources compilation
+After a resource file `*.qrc` is created in Qt Designer we must call the resource compiler to 
+be able to import a resource module
