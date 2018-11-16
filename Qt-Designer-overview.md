@@ -56,8 +56,9 @@ Qt Designer provides four editing modes that can be selected in the toolbar.
 Call of `pyuic5` compiler 
 ```
 pyuic5 example_dialog.ui -x -o example_dialog_ui.py
-
+```
 produces a file like:
+
 ```
 ...
 # Created by: PyQt5 UI code generator 5.11.2
@@ -74,7 +75,6 @@ class Ui_ExampleDialog(object):
         self.ok_pushButton = QtWidgets.QPushButton(exampleDialog)
         ...
 ```
-
 This file should not be edited manually in order to allow further updates form the origin UI file.
 Proper usage can be to make a class responsible for the dialog logic and use the UI class in it.
 ```
@@ -89,6 +89,25 @@ class ExampleDialog():
 ```
 Note that names of individual widget objects can be specified in the Property Editor, this helps to keep the code readable.
 
+### Compact integration into an app
+
+If the intermediate file containing class Ui_ExampleDialog isn't needed, then there is possibility of loading ui directly into a Qt base class:
+```
+from PyQt5 import uic
+...
+class ExampleDialog(QDialog):
+    def __init__(parent=None):
+        super(ExampleDialog, self).__init__(parent)
+
+        uic.loadUi("path_to_ui_file", self)    #user interface is created in this class from specified ui file
+
+        self.ok_pushButon.clicked.connect(self.ok_click_handle())
+    def ok_click_handle(self):
+         pass
+```
+
 ## Resources compilation
 After a resource file `*.qrc` is created in Qt Designer we must call the resource compiler to 
 be able to import a resource module
+
+
